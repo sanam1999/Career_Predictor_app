@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Career Job Level Predictor</h2>
+        <form method="post" action="/predict">
+            
+            <input type="number" name="Age" placeholder="Age" >
+            <input type="text" name="Gender" placeholder="Gender (Male/Female/Other)" >
+            <input type="number" step="0.01" name="High_School_GPA" placeholder="High School GPA" >
+            <input type="number" step="0.01" name="University_Ranking" placeholder="University Ranking" >
+            <input type="number" step="0.01" name="University_GPA" placeholder="University GPA" >
+            <input type="text" name="Field_of_Study" placeholder="Field of Study" >
+            <input type="number" name="Internships_Completed" placeholder="Internships Completed" >
+            <input type="number" name="Projects_Completed" placeholder="Projects Completed" >
+            <input type="number" name="Certifications" placeholder="Certifications" >
+            <input type="number" step="0.1" name="Soft_Skills_Score" placeholder="Soft Skills Score" >
+            <input type="number" name="Starting_Salary" placeholder="Starting Salary" >
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+    <div class="result">
+        <div class="data"></div>
+        <button class="btn2" onclick="TryAgain()">Try Again </button>
+    </div>
+</body>
+<script src=""></script>
+<script rel="stylesheet" src="{{ url_for('static', filename='scrpt.js') }}"></script>
+</html>
+
