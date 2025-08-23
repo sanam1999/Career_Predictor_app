@@ -1,6 +1,6 @@
-from flask import Flask, request, render_template, jsonify
-import pandas as pd
-import joblib
+from flask import Flask, request, render_template, jsonify # type: ignore
+import pandas as pd # type: ignore
+import joblib # type: ignore
 
 app = Flask(__name__)
 
