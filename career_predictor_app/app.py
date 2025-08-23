@@ -4,8 +4,8 @@ import joblib # type: ignore
 
 app = Flask(__name__)
 
-# Load the model and label encoder
-model = joblib.load("career_model.pkl")
+
+model = joblib.load("XGBClassifier_model.pkl")
 label_encoder = joblib.load("label_encoder.pkl")
 
 @app.route("/")
